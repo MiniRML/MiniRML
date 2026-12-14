@@ -1,6 +1,6 @@
 # Hi, I’m MiniRML
 
-I build tools for game artists and developers. I work on mesh optimization, asset conversion and regression tests.
+I study Game Design at the University of Southern California’s School of Cinematic Arts. I build open-source tools for game artists and developers, with a focus on 3D mesh optimization and asset conversion.
 
 ## [MeshSteps](https://github.com/MiniRML/MeshSteps) · Primary maintainer
 
